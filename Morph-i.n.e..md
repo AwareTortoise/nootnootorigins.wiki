@@ -19,9 +19,7 @@ Allows the Player to switch between 1 of 5 different sizes.
 - 75% Less Damage Dealt
 - 4x Damage Taken
 
-
-1/2 (0.5) Height:
-----------------
+### 2. 1/2 (0.5) Height:
 
 - Reach 2x of Size // Normal
 - Motion 1.5x of Size // 0.75 of Normal
@@ -30,13 +28,11 @@ Allows the Player to switch between 1 of 5 different sizes.
 - 50% Less Hunger
 - 2x Damage Taken
 
-1 (1) Height:
-----------------
+### 3. 1 (1) Height:
 
 - Normal Player
 
-2.5 (2.5) Height:
-----------------
+### 4. 2.5 (2.5) Height:
 
 - Reach 0.7x of Size // 1.75 of Normal
 - Motion 0.75x of Size // 1.875 of Normal
@@ -45,8 +41,7 @@ Allows the Player to switch between 1 of 5 different sizes.
 - 4x Hunger
 - 50% Less Damage Taken
 
-5 (5) Height:
-----------------
+### 5. 5 (5) Height:
 
 - Reach 0.5x of Size // 2.5 of Normal
 - Motion 0.4 of Size // 2 of Normal
