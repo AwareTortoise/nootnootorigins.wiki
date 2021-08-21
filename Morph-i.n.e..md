@@ -7,8 +7,7 @@ You are capable of changing the size of your body, however different sizes have 
 Allows the Player to switch between 1 of 5 different sizes.
 *(See Beneath for More Details)*
 
-Has 5 different sizes:
-===============================
+## Has 5 different sizes:
 
 1/16 (0.25) Height:
 ----------------
