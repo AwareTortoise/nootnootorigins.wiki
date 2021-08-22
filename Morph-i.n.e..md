@@ -52,3 +52,28 @@ Allows the Player to switch between 1 of 5 different sizes.
 - 6x Hunger
 - 66% Less Damage Taken
 
+## 3. You can climb up walls when small
+
+- At size 1/16 (0.25) or 1/2 (0.5) the Player can "climb" up walls/blocks
+
+## 4. Totally Not A Drug Addiction
+
+**You can 'consume sugar' when you are small, granting you 'special abilities' for a while**
+- Eating "Sugar" gives:
+- Speed 10 for 20s
+- Jump Boost 2 for 20s
+- It has a 20s cooldown
+
+## 5. High Power
+
+**When you are big, you are so strong that you can launch entities when you break blocks.**
+- All blocks broken by the Player when at size 5 (5) explode
+- Explosions launch Other Players upwards greatly
+- Can only be done at 11 Hunger Points or greater
+- Uses 1 Hunger Point
+
+## 6. Too Heavy
+
+**When you are big, you are too heavy to use the elytra.**
+- When at size 2.5 (2.5) or 5 (5), the Player cannot wear elytra
+- Upon growth, the elytra will "pop off" the Player
