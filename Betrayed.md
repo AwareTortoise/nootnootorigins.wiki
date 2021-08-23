@@ -2,7 +2,7 @@
 
 # Powers
 
-## Madness
+## 1. Madness
 
 **Your madness has made you incapable of using a bow or shield, and you cannot wear armour as well decreasing their efficiency**
 Player cannot use Shields
@@ -11,9 +11,9 @@ Player has 4 armour points removed
 
 _This stuff is so spread in the code that there could be more but I can't find it/have put it somewhere else -S_
 
-Your body has adapted to allow you to gain saturation from the creatures you kill, however you are now unable to eat food.
-===
+## 2. A Hunger for Death
 
+**Your body has adapted to allow you to gain saturation from the creatures you kill, however you are now unable to eat food.**
 The Player cannot eat "normal" food.
 The Player can still eat Cake and Poisonous Potatoes
 When the Player kills another entity, they gain 10 Hunger, 10 Saturation, and adds 1 Greg Point.
