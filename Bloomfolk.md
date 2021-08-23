@@ -67,6 +67,86 @@ Flowers can only be eaten when below 20 Hunger.
 - Peonies
 - Rose Bushes
 - Sunflowers
-
+.
 - Give 8 Hunger
 - Give 4 Saturation
+
+## 3. Cow Hide
+
+**Due to your thick skin, you have a slight increase in armour.**
+Adds 4 armour points to the Plater.
+(This is worse than Sturdy Skin, which gives 8)
+
+## 4. Overworld Mobs are Neutral
+
+All Overworld mobs within 64 blocks which aren't on Team Ghost join Team Bloomfolk.
+When hit by the Player, they leave Team Bloomfolk.
+
+## 5. Photosynthesis
+
+**You can photosynthesize in the sun giving you speed and resistance, but you get weakness in the dark.**
+When exposed to the sky, and in Light Levels of 12 and above:
+- Gives Speed I (for 6 ticks)
+- Gives resistance I (for 6 ticks)
+
+When in Light Levels of 13 and below:
+- Gives Weakness I (for 10 ticks)
+
+## 6. Immune
+
+**As you produce milk, you are immune to all bad potion effects.**
+The Player is immune to the following effects:
+- Hunger
+- Mining Fatigue
+- Levitation
+- Nausea
+- Poison
+- [Bad Luck](https://minecraft.fandom.com/wiki/Bad_Luck#Causes)
+- Wither
+
+## 7. Guilt
+
+**Attackers feel guilty after attacking you.**
+When Other Players attack the Player, they get Weakness I for 2s.
+This has a 4s Cooldown
+
+## 8. Flammable
+
+**You are very flammable, causing you to take x4 the damage from burning**
+Fire Damage and Lava Damage are Doubled
+
+## 9. Less Damage
+
+**You deal half the damage of a normal player.**
+The Player deals half (x0.5) damage.
+
+## 10. happy_villager.json
+
+{
+"type": "origins:action_over_time",
+"hidden": true,
+"interval": 40,
+"entity_action": {
+"type": "origins:and",
+"actions": [
+{
+"type": "origins:execute_command",
+"command": "data modify storage hated vill set value {Type: \"trading\", Value: 50}",
+"permission_level": 4
+},
+{
+"type": "origins:execute_command",
+"command": "data modify storage hated vill.Target set from entity @s UUID",
+"permission_level": 4
+},
+{
+"type": "origins:execute_command",
+"command": "execute as @e[type=minecraft:villager] run data modify entity @s Gossips append from storage minecraft:hated vill",
+"permission_level": 4
+}
+]
+}
+}
+
+_I have absolutely no clue what this does -S
+Like seriously I've done testing and it doesn't seem to do anything-S_
