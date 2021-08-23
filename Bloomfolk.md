@@ -15,47 +15,47 @@ _Due to Bloomfolk being immune to poison and hunger, Poisonous Potatoes could ac
 The Player is able to eat different types of flowers, gaining different effects from them.
 Flowers can only be eaten when below 20 Hunger.
 
-Allia:
----
+### Allia:
+
 
 - Give 4 Hunger
 - Give 2 Saturation
 - Give 20s of Fire Resistance
 
-Blue Orchids:
----
+### Blue Orchids:
+
 
 - Give 4 Hunger
 - Give 2 Saturation (hunger)
 - Give 7 ticks of Saturation (effect)
 
-Dandelions:
----
+### Dandelions:
+
 
 - Give 4 Hunger
 - Give 2 Saturation (hunger)
 - Give 7 ticks of Saturation (effect)
 
-Cornflowers:
----
+### Cornflowers:
+
 - Give 4 Hunger
 - Give 2 Saturation
 - Give 30s of Jump Boost II
 
-Oxeye Daisies:
----
+### Oxeye Daisies:
+
 - Give 4 Hunger
 - Give 2 Saturation
 - Give 40s of Regeneration
 
-Poppies:
----
+### Poppies:
+
 - Give 4 Hunger
 - Give 2 Saturation
 - Give 25s of Night Vision
 
-Other Flowers:
----
+### Other Flowers:
+
 - Including:
 - Azure Bluets
 - Red Tulips
@@ -67,6 +67,6 @@ Other Flowers:
 - Peonies
 - Rose Bushes
 - Sunflowers
-.
+
 - Give 8 Hunger
 - Give 4 Saturation
