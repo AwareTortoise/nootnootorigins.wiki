@@ -19,3 +19,8 @@ The Player can still eat Cake and Poisonous Potatoes
 When the Player kills another entity, they gain 10 Hunger, 10 Saturation, and adds 1 Greg Point.
 If the entity is a Creeper, it adds an additional 49 Greg Points (for a total of 50)
 If the entity is another Player, the Player gains 2 Hunger and 2 Saturation instead.
+
+## 3. Extreme Hunger
+
+**You have a bottomless appetite for death, and thus lose hunger faster.**
+The Player has 4x faster hunger loss
