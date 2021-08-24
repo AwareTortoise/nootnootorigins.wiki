@@ -1,4 +1,4 @@
-## A poor soul betrayed by the gods. You now have to subsist on the souls and pain of others to live.
+## A poor soul, smitten by the Gods from whom you once learned their power. You are now cursed to sustain yourself upon the lifeforce of others in order to survive.
 
 # Powers
 
