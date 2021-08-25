@@ -18,10 +18,10 @@ _This stuff is so spread in the code that there could be more but I can't find i
 
 **You are tantalised with an inability to consume regular food, having been cursed to receive sustenance from the pain of others.**
 The Player cannot eat "normal" food.
-The Player can still eat Cake and Poisonous Potatoes
+The Player can still eat Cake and Poisonous Potatoes.
 When the Player kills another entity, they gain 10 Hunger, 10 Saturation, and adds 1 Greg Point.
-If the entity is a Creeper, it adds an additional 49 Greg Points (for a total of 50)
-When the Player 
+If the entity is a Creeper, it adds an additional 49 Greg Points (for a total of 50).
+When the Player hits another Player, they gain 1 Hunger Point and 1 Saturation Point.
 
 
 (kill_hunger, player_kill_hunger)
@@ -29,7 +29,7 @@ When the Player
 ## 3. Extreme Hunger
 
 **You are burdened with an inextinguishable appetite for the souls of others, causing you to lose hunger at a much greater rate.**
-The Player has 4x faster hunger loss
+The Player has 4x faster Hunger loss.
 
 
 (extreme_hunger)
@@ -37,6 +37,24 @@ The Player has 4x faster hunger loss
 ## 4. A Silver Lining
 
 **After you liberate 1000 creatures, you are able to release the learned powers of the Pantheon for a short period of time.**
+When the Player is at 1000 Greg Points, they can activate Greg Mode (Primary Ability).
+Activating Greg Mode will send the message "The beast has released its true form"
+When in Greg Mode, the Player:
+- Gains Speed III (for 30 ticks)
+- Gains Glowing I (for 30 ticks)
+- Jump Boost I (for 30 ticks)
+- Night Vision I (for 12s ticks)
+- Water Breathing I (for 30 ticks)
+- Fire Resistance I (for 30 ticks)
+- Loses 3 Greg Points per second.
+- Gains +18 Attack Damage
+
+When at 0 Greg Points, Greg Mode will deactivate.
+Upon Deactivation, it will send the message "The beast has ran out of energy and returned to its original form."
+
+
+(blood_bar, the_true_beast, bool, the_true_beast_powers, remove_bool,  the_true_beast_remove)
+
 
 
 "morgan:hungry_glow",
