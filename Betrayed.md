@@ -2,7 +2,7 @@
 
 # Powers
 
-## 1. Madness
+## 1. Curse of Madness
 
 **You were sent mad, reducing your ability to comprehend battle beyond simple swords.**
 Player cannot use Shields
@@ -14,16 +14,46 @@ Player has 4 armour points removed
 
 _This stuff is so spread in the code that there could be more but I can't find it/have put it somewhere else -S_
 
-## 2. A Hunger for Death
+## 2. A Mania for Pain (ia)
 
-**Your body has adapted to allow you to gain saturation from the creatures you kill, however you are now unable to eat food.**
+**You are tantalised with an inability to consume regular food, having been cursed to receive sustenance from the pain of others.**
 The Player cannot eat "normal" food.
 The Player can still eat Cake and Poisonous Potatoes
 When the Player kills another entity, they gain 10 Hunger, 10 Saturation, and adds 1 Greg Point.
 If the entity is a Creeper, it adds an additional 49 Greg Points (for a total of 50)
-If the entity is another Player, the Player gains 2 Hunger and 2 Saturation instead.
+When the Player 
+
+
+(kill_hunger, player_kill_hunger)
 
 ## 3. Extreme Hunger
 
-**You have a bottomless appetite for death, and thus lose hunger faster.**
+**You are burdened with an inextinguishable appetite for the souls of others, causing you to lose hunger at a much greater rate.**
 The Player has 4x faster hunger loss
+
+
+(extreme_hunger)
+
+## 4. A Silver Lining
+
+**After you liberate 1000 creatures, you are able to release the learned powers of the Pantheon for a short period of time.**
+
+
+"morgan:hungry_glow",
+        "morgan:blood_bar",
+        "morgan:the_true_beast",
+        "morgan:bool",
+        "morgan:the_true_beast_powers",
+        "morgan:remove_bool",
+        "morgan:miners_arms",
+        "morgan:strong_arms_break_speed",
+        "morgan:beast_buffs",
+        "morgan:the_true_beast_remove",
+        "morgan:jump_bool",
+        "morgan:double_jump",
+        "morgan:dash",
+        "morgan:happy_villager",
+        "morgan:just_fucking_explode",
+        "morgan:extra_craftings",
+        "morgan:soul_sand_valley"
+	],
