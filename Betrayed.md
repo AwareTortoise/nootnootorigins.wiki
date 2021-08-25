@@ -8,6 +8,8 @@
 Player cannot use Shields
 Player cannot use Ranged Weapons (Bow, Crossbow, Trident)
 Player has 4 armour points removed
+
+
 (no_shield, no_bow, less_armour)
 
 _This stuff is so spread in the code that there could be more but I can't find it/have put it somewhere else -S_
