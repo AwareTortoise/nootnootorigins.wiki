@@ -67,8 +67,6 @@ Breaks those blocks 5x times faster than as with a normal fist.
 
 
 "morgan:hungry_glow",
-        "morgan:miners_arms",
-        "morgan:strong_arms_break_speed",
         "morgan:beast_buffs",
         "morgan:jump_bool",
         "morgan:double_jump",
