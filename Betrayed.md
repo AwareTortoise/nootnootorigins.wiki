@@ -55,18 +55,21 @@ Upon Deactivation, it will send the message "The beast has ran out of energy and
 
 (blood_bar, the_true_beast, bool, the_true_beast_powers, remove_bool,  the_true_beast_remove)
 
+## 5. Dwarven Arms
+
+**You possess the power to mine with your bare fists, which you have learnt from the Dwarven Gods**
+Allows the Player to break all blocks in "morgan:all_stone" as though broken with a pickaxe.
+Breaks those blocks 5x times faster than as with a normal fist.
+
+
+(miners_arms, strong_arms_break_speed)
+
 
 
 "morgan:hungry_glow",
-        "morgan:blood_bar",
-        "morgan:the_true_beast",
-        "morgan:bool",
-        "morgan:the_true_beast_powers",
-        "morgan:remove_bool",
         "morgan:miners_arms",
         "morgan:strong_arms_break_speed",
         "morgan:beast_buffs",
-        "morgan:the_true_beast_remove",
         "morgan:jump_bool",
         "morgan:double_jump",
         "morgan:dash",
