@@ -64,7 +64,23 @@ Breaks those blocks 5x times faster than as with a normal fist.
 
 (miners_arms, strong_arms_break_speed)
 
+## 6. A Powerful Hunger
 
+**If you fail to fulfil your cursed Hunger, the hidden fury of the Gods will cause you to explode with the death of a Thousand creatures.**
+Upon reaching 0 Hunger, you "explode", flinging all nearby players into the air.
+This will:
+- Playsound particle.soul_escape
+- Playsound entity.ghast_hurt
+- Playsound entity.axolotl.death
+- Playsound entity.blaze.death
+- Playsound entity.cat.death
+- Playsound entity.creeper.hurt
+- Playsound entity.dolphin.death
+- Create soul particles above the Player
+- Kill the Player
+
+
+(just_fucking_explode)
 
 "morgan:hungry_glow",
         "morgan:beast_buffs",
@@ -72,7 +88,6 @@ Breaks those blocks 5x times faster than as with a normal fist.
         "morgan:double_jump",
         "morgan:dash",
         "morgan:happy_villager",
-        "morgan:just_fucking_explode",
         "morgan:extra_craftings",
         "morgan:soul_sand_valley"
 	],
