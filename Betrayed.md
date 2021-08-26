@@ -22,9 +22,10 @@ The Player can still eat Cake and Poisonous Potatoes.
 When the Player kills another entity, they gain 10 Hunger, 10 Saturation, and adds 1 Greg Point.
 If the entity is a Creeper, it adds an additional 49 Greg Points (for a total of 50).
 When the Player hits another Player, they gain 1 Hunger Point and 1 Saturation Point.
+When in the Soul Sand Valley Biome, the Player gets 2 Greg Points per second.
 
 
-(kill_hunger, player_kill_hunger)
+(kill_hunger, player_kill_hunger, soul_sand_valley)
 
 ## 3. Extreme Hunger
 
@@ -48,6 +49,7 @@ When in Greg Mode, the Player:
 - Fire Resistance I (for 30 ticks)
 - Loses 3 Greg Points per second.
 - Gains +18 Attack Damage
+- Can see all other nearby entities as though they have Glowing.
 
 When at 0 Greg Points, Greg Mode will deactivate.
 Upon Deactivation, it will send the message "The beast has ran out of energy and returned to its original form."
@@ -82,12 +84,27 @@ This will:
 
 (just_fucking_explode)
 
+# Hidden Powers:
+
+## 1. beast_buffs
+
+The Player gains a hidden +5% (x1.05) Movement Speed
+The Player gains a hidden +50% (x1.5) Attack Damage
+
+## 2. hungry_glow
+
+When at 8 Hunger Points or lower, the Player can see all nearby entities, as though they had Glowing.
+
+## 3. double_jump and jump_bool
+
+Allows the Player to take a second jump* mid-air.
+Plays Sound particle.soul_escape.
+Displays Particle soul at the Player's feet.
+*Actually adds 0.75 to the player's upwards y velocity.
+
 "morgan:hungry_glow",
-        "morgan:beast_buffs",
         "morgan:jump_bool",
         "morgan:double_jump",
         "morgan:dash",
         "morgan:happy_villager",
         "morgan:extra_craftings",
-        "morgan:soul_sand_valley"
-	],
