@@ -7,6 +7,6 @@ talk to stan if you want stuff on here
 
 
 - [[Betrayed]]
-- [[Better Shulk]]
+- [[Better Shulker]]
 - [[Bloomfolk]]
 - [[Morph-i.n.e.]]
